@@ -1,8 +1,8 @@
-# 🗓️ Ugens madplan — Uge 48 (23.–29. November 2026)
+# 🗓️ Ugens madplan — Uge 49 (30. nov.–6. dec. 2026)
 
 > **Supermarked denne uge:** Føtex
 > **Budget:** 700–900 DKK/uge for to personer
-> Automatisk genereret: Monday 23. November 2026
+> Automatisk genereret: Monday 30. November 2026
 
 ---
 
@@ -10,12 +10,12 @@
 
 | Dag | Ret | Opskriftskilde |
 |-----|-----|----------------|
-| Mandag | Pasta med mozzarella og tomater (bøffelmozzarella + friske tomater) | [Pasta med mozzarella og tomater](https://www.valdemarsro.dk/pasta-med-mozzarella-og-tomater/) |
-| Tirsdag | Kartoffelpizza med mascarpone, burrata og rød peberfrugt | [Sondagspizza](https://www.valdemarsro.dk/sondagspizza/) |
-| Onsdag | Omelet med feta, tomat og sprød salat | [Omelet med gedefeta, tomat og sprød salat](https://www.valdemarsro.dk/omelet-med-gedefeta-tomat-og-sprod-salat/) |
-| Torsdag | Wok med grøntsager og fyldt pasta (spinat) | [Grøntsagswok](https://www.valdemarsro.dk/groentsagswok/) |
-| Fredag | Kylling tikka masala med jasminris 🍗 | [Vegetar korma](https://www.valdemarsro.dk/vegetar-korma/) |
-| Weekend (valgfri) | Svampelasagne med salat | [Svampelasagne](https://www.valdemarsro.dk/svampelasagne/) |
+| Mandag | Pasta med mozzarella og tomater (tilbud: mozzarella + hakkede tomater) | [Pasta med mozzarella og tomater](https://www.valdemarsro.dk/pasta-med-mozzarella-og-tomater/) |
+| Tirsdag | Vegetar ramen med svampe og æg (tilbud: ramen nudler + æg) | [Vegetar ramen med svampe og æg](https://www.valdemarsro.dk/vegetar-ramen-med-svampe-og-aeg/) |
+| Onsdag | Kartoffelpizza med mascarpone og burrata (tilbud: kartofler + mascarpone-pastasauce + burrata) | [Kartoffelvafler med ovnbagt grønt og burrata](https://www.valdemarsro.dk/kartoffelvafler-med-ovnbagt-groent-og-burrata/) |
+| Torsdag | Pesto pasta med feta og salat (tilbud: fuldkornspasta + feta + pesto) | [Pesto pasta](https://www.valdemarsro.dk/pesto-pasta/) |
+| Fredag | Kylling i fad med rodfrugter (tilbud: kyllingeunderlår) | [Kylling i fad med grønt](https://www.valdemarsro.dk/kylling-i-fad-med-groent/) |
+| Weekend (valgfri) | Risotto med svampe og parmesan — hyggelig søndagsret | [Risotto med svampe](https://www.valdemarsro.dk/risotto-med-svampe/) |
 
 ---
 
@@ -23,194 +23,198 @@
 
 ---
 
-### 🍝 Mandag — Pasta med bøffelmozzarella og tomater
+### 🍝 Mandag: Pasta med mozzarella og tomater
 
-**Ingredienser (2 personer)**
-- 250 g økologisk fuldkornspasta (penne)
-- 125 g bøffelmozzarella
-- 200 g Red Pearl tomater (eller hakkede tomater)
+**Ingredienser (2 pers.)**
+- 300 g pasta (fx penne eller fusilli)
+- 1 dåse økologiske hakkede tomater (400 g)
+- 1 kugle bøffelmozzarella (125 g)
 - 2 fed hvidløg
 - Frisk basilikum
-- Olivenolie, salt, peber
+- Olivenolie, salt, peber, chiliflager
 
 **Fremgangsmåde**
-1. Kog pastaen al dente efter pakkens anvisning i saltet vand.
-2. Halvér tomaterne og steg dem kort i olivenolie på en varm pande i 3–4 min.
-3. Tilsæt finthakket hvidløg og steg yderligere 1 min.
-4. Hæld kogevand fra pastaen (gem en kop), dræn og vend pastaen i panden.
-5. Tilsæt lidt pastavand for en cremet konsistens — smag til med salt og peber.
-6. Anret i skåle og læg bøffelmozzarella i stykker ovenpå.
-7. Afslut med frisk basilikum og et skvæt olivenolie.
+1. Kog pasta efter pakkens anvisning i saltet vand.
+2. Varm olivenolie i en pande og svits hakket hvidløg ved middelvarme i 1–2 min.
+3. Tilsæt hakkede tomater og lad saucen simre 10–12 min. Krydr med salt, peber og chiliflager.
+4. Riv eller hak mozzarellaen i grove stykker.
+5. Vend den kogte pasta i tomatsaucen.
+6. Anret i skåle, læg mozzarellastykker ovenpå og drys med frisk basilikum.
+7. Afslut med et skvæt god olivenolie og server straks.
 
 🔗 [valdemarsro.dk/pasta-med-mozzarella-og-tomater](https://www.valdemarsro.dk/pasta-med-mozzarella-og-tomater/)
 
 ---
 
-### 🍕 Tirsdag — Kartoffelpizza med mascarpone, burrata og rød peberfrugt
+### 🍜 Tirsdag: Vegetar ramen med svampe og æg
 
-**Ingredienser (2 personer)**
-- 2 pizzabunde (købes færdige eller hjemmelavede)
-- 1 ds pastasauce med mascarpone (350 g — Salling Princip)
-- 125 g burrata
-- 2 røde peberfrugter
-- 500 g danske aspargeskartofler (tyndt skivede)
-- Olivenolie, rosmarin, salt, peber
+**Ingredienser (2 pers.)**
+- 2 pakker Ita-San ramen nudler (200 g i alt)
+- 4 æg (2 blødkogte til topping)
+- 200 g blandede svampe (fx champignon eller shiitake)
+- 1 liter grøntsagsbouillon
+- 2 spsk sojasauce
+- 1 spsk sesamolie
+- 2 fed hvidløg + 1 stk. ingefær
+- Forårsløg og evt. tang/nori til pynt
 
 **Fremgangsmåde**
-1. Varm ovnen op til 220°C (varmluft).
-2. Skær kartoflerne i meget tynde skiver og vend dem i olivenolie, salt og rosmarin.
-3. Skær peberfrugterne i strimler.
-4. Smør pizzabundene med mascarponesauce.
-5. Fordel kartoffelskiver og peberfrugtstrimler jævnt over pizzaerne.
-6. Bag i ovnen 15–18 min, til bunden er sprød og kartoflerne er møre.
-7. Tag ud af ovnen, læg burrata i stykker over og servér straks med en drizzle af olivenolie.
+1. Blødkog æggene i 6–7 min, afkøl i isvand og pil dem. Halver og sæt til side.
+2. Svits hakket hvidløg og revet ingefær i sesamolie i en stor gryde.
+3. Tilsæt skivede svampe og steg 3–4 min til de er gyldne.
+4. Hæld bouillon i gryden, tilsæt sojasauce og lad det simre 8–10 min.
+5. Kog ramen nudler efter pakkens anvisning (ca. 3 min) — enten i bouillonen eller separat.
+6. Fordel nudler og bouillon i to store skåle.
+7. Top med halverede æg, forårsløg og evt. et par dråber chili- eller sesamolie.
 
-🔗 [valdemarsro.dk/sondagspizza](https://www.valdemarsro.dk/sondagspizza/)
+🔗 [valdemarsro.dk/vegetar-ramen-med-svampe-og-aeg](https://www.valdemarsro.dk/vegetar-ramen-med-svampe-og-aeg/)
 
 ---
 
-### 🍳 Onsdag — Omelet med feta, tomat og sprød salat
+### 🍕 Onsdag: Kartoffelpizza med mascarpone og burrata
 
-**Ingredienser (2 personer)**
-- 6 æg (str. M/L)
+**Ingredienser (2 pers.)**
+- 1 portion pizzadej (eller 2 købt fladbrød)
+- 350 g pizzasauce med mascarpone (1 glas — tilbud)
+- 1 burrata (125 g)
+- 300 g kartofler (kogte og skivede)
+- Frisk rosmarin eller timian
+- Olivenolie, salt, peber
+- Evt. lidt parmesan til drys
+
+**Fremgangsmåde**
+1. Forvarm ovnen til 230°C (varmluft 210°C).
+2. Kog kartoflerne let (må godt være lidt hårde) og skær i tynde skiver.
+3. Rul dejen ud på en bagepapirbeklædt bageplade.
+4. Smør mascarpone-pastasaucen jævnt over dejen som bund.
+5. Fordel kartoffelskiver ovenpå. Drys med rosmarin/timian, olivenolie, salt og peber.
+6. Bag pizzaen i 12–15 min til bunden er sprød og gylden.
+7. Tag pizzaen ud, læg burrata over i klumper og server straks — burrata smelter dejligt af varmen.
+
+🔗 [valdemarsro.dk/kartoffelvafler-med-ovnbagt-groent-og-burrata](https://www.valdemarsro.dk/kartoffelvafler-med-ovnbagt-groent-og-burrata/)
+
+---
+
+### 🌿 Torsdag: Pesto pasta med feta og salat
+
+**Ingredienser (2 pers.)**
+- 300 g økologisk fuldkornspasta (fusilli eller penne)
+- 1 glas pesto (150 g — tilbud)
 - 100 g feta
-- 200 g Red Pearl tomater (halverede)
-- 1 håndfuld spinat (fra fyldt pasta-pakken — alternativt løs spinat)
-- ½ agurk
-- Olivenolie, salt, peber, friske krydderurter
+- 200 g cherrytomater (Intensity- eller Red Pearl-tomater)
+- Håndfuld rucola eller bladesalat
+- Olivenolie, citronsaft, salt, peber
 
 **Fremgangsmåde**
-1. Pisk æggene let med salt og peber.
-2. Varm olivenolie op i en pande ved middel-høj varme.
-3. Hæld æggemassen i og lad den stivne i kanten.
-4. Fordel halverede tomater og smuldret feta over den ene halvdel af omeletten.
-5. Fold omeletten og lad den blive fast — ca. 2–3 min mere.
-6. Lav en hurtig salat af spinat, agurk og halverede tomater med olivenolie og salt.
-7. Servér omeletten med salaten ved siden af.
+1. Kog pasta i rigeligt saltet vand efter anvisningen.
+2. Halvér cherry-tomaterne og vend dem i lidt olivenolie, salt og peber.
+3. Gem 3–4 spsk pastavand, dræn derefter pastaen.
+4. Rør pestoen i den varme pasta, brug lidt pastavand for cremet konsistens.
+5. Smuldr fetaen over pastaen.
+6. Anret med rucola og tomater ved siden af eller vendt i.
+7. Afslut med et skvæt citronsaft og server straks.
 
-🔗 [valdemarsro.dk/omelet-med-gedefeta-tomat-og-sprod-salat](https://www.valdemarsro.dk/omelet-med-gedefeta-tomat-og-sprod-salat/)
+🔗 [valdemarsro.dk/pesto-pasta](https://www.valdemarsro.dk/pesto-pasta/)
 
 ---
 
-### 🥢 Torsdag — Wok med grøntsager og fyldt spinatpasta
+### 🍗 Fredag: Kylling i fad med rodfrugter
 
-**Ingredienser (2 personer)**
-- 250 g fyldt pasta (spinatvarianten fra køl)
-- 2 røde peberfrugter
+**Ingredienser (2 pers.)**
+- 400 g økologiske kyllingeunderlår (tilbud)
+- 400 g kartofler (skåret i både)
 - 2 gulerødder
-- 2 fed hvidløg
-- 1 spsk. soja
-- 1 spsk. sesamolie
-- Frisk ingefær (lille stykke)
-- Olivenolie, salt, peber, evt. sesamfrø
+- 1 rødløg
+- 3 fed hvidløg
+- 1 citron (saft og skal)
+- Frisk timian og rosmarin
+- Olivenolie, salt, peber, paprika
 
 **Fremgangsmåde**
-1. Kog den fyldte pasta efter anvisning — 3–4 min i saltet vand — og dræn.
-2. Skær peberfrugter og gulerødder i strimler.
-3. Varm en wok eller stor pande op til høj varme med olivenolie.
-4. Svits hvidløg og ingefær i 1 min.
-5. Tilsæt grøntsagerne og wok ved høj varme i 4–5 min — de skal have bid.
-6. Tilsæt soja og sesamolie, vend godt rundt.
-7. Vend forsigtigt den kogte pasta i wokken og servér straks — evt. med sesamfrø.
+1. Forvarm ovnen til 200°C.
+2. Skær kartofler i både og gulerødder i stykker. Halvér rødløget.
+3. Fordel alle grøntsager i et ovnfast fad og vend med olivenolie, salt, peber og paprika.
+4. Læg kyllingeunderlårene ovenpå. Gnid dem med olivenolie, salt, peber og citronskal.
+5. Klem citron over det hele og læg timian og rosmarin på toppen.
+6. Bag i ovnen i 35–40 min til kyllingen er gylden og gennemstegt (ca. 75°C i kernen).
+7. Server direkte fra fadet — evt. med en grøn salat ved siden af.
 
-🔗 [valdemarsro.dk/groentsagswok](https://www.valdemarsro.dk/groentsagswok/)
+🔗 [valdemarsro.dk/kylling-i-fad-med-groent](https://www.valdemarsro.dk/kylling-i-fad-med-groent/)
 
 ---
 
-### 🍗 Fredag — Kylling tikka masala med jasminris *(ugens køddag)*
+### 🍄 Weekend (valgfri): Risotto med svampe
 
-**Ingredienser (2 personer)**
-- 400 g hakket kyllingekød (eller kyllingelår, skåret i stykker)
-- 300 g jasminris
-- 400 g økologiske hakkede tomater
-- 1 rød peberfrugt
-- 1 løg
-- 2 fed hvidløg
-- 1 spsk. tikka masala krydderi
-- 150 ml madlavningsfløde (AMA 15%)
-- Olivenolie, salt, koriander til pynt
-
-**Fremgangsmåde**
-1. Kog jasminris efter pakken (ca. 12 min).
-2. Svits løg og hvidløg i olivenolie på en stor pande — ca. 3 min.
-3. Tilsæt kyllingen og brun den godt ad, 5–6 min.
-4. Tilsæt tikka masala-krydderiet og rør godt rundt i 1 min.
-5. Hæld hakkede tomater og skåret peberfrugt i — lad simre 10 min.
-6. Tilsæt fløden og lad koge op — smag til med salt.
-7. Servér over jasminris, pyntet med koriander.
-
-🔗 [valdemarsro.dk/vegetar-korma](https://www.valdemarsro.dk/vegetar-korma/) *(tilpas med kylling)*
-
----
-
-### 🍝 Weekend (valgfri) — Svampelasagne med salat
-
-**Ingredienser (2 personer)**
-- 250 g blandede svampe
-- 6–8 lasagneplader
-- 400 g hakkede tomater
-- 100 g feta (smuldret i fyldet)
-- 1 løg, 2 fed hvidløg
-- 250 ml madlavningsfløde
-- Revet parmesan til topping
-- Olivenolie, timian, salt, peber
+**Ingredienser (2 pers.)**
+- 300 g risotto-ris (arborio)
+- 300 g blandede svampe
+- 1 skalotteløg + 2 fed hvidløg
+- 1 dl hvidvin (kan udelades)
+- 800 ml varm grøntsagsbouillon
+- 50 g parmesan (revet)
+- 30 g smør
+- Frisk timian, salt, peber
 
 **Fremgangsmåde**
-1. Varm ovnen til 200°C.
-2. Svits løg og hvidløg i olivenolie — tilsæt svampe og steg til de er gyldne (5–7 min).
-3. Hæld hakkede tomater i, smag til med timian, salt og peber — lad simre 5 min.
-4. Bland fløde med lidt mel til en hurtig bechamel, smag til med salt.
-5. Lag i et ildfast fad: tomatsauce → lasagneplader → bechamel → gentag.
-6. Afslut med bechamel og revet parmesan — smuldret feta kan fordeles mellem lagene.
-7. Bag 25–30 min til lasagnen bobler og er gylden på toppen.
+1. Svits hakket løg og hvidløg i smør ved middelvarme til bløde og glasagtige.
+2. Tilsæt svampe og steg 4–5 min til de er gyldne. Tag halvdelen fra til pynt.
+3. Tilsæt risene og rør til de er let gennemsigtige (1–2 min).
+4. Hæld hvidvin i og lad det koge næsten ind.
+5. Tilsæt varm bouillon én øse ad gangen under konstant omrøring — ca. 18–20 min.
+6. Rør parmesan og en klat smør i til sidst for cremet konsistens.
+7. Server med de reserverede svampe på toppen og frisk timian.
 
-🔗 [valdemarsro.dk/svampelasagne](https://www.valdemarsro.dk/svampelasagne/)
+🔗 [valdemarsro.dk/risotto-med-svampe](https://www.valdemarsro.dk/risotto-med-svampe/)
 
 ---
 
 ## 🛒 Indkøbsliste — Føtex
 
 ### 🥦 Grøntsager & frugt
-- Rød peberfrugt × 4 stk. → **36 DKK** *(4 × 9 DKK — tilbud)*
-- Red Pearl tomater 200 g × 2 pk. → **56 DKK** *(2 × 28 DKK — tilbud)*
-- Gulerødder 500 g → ca. 10 DKK
-- Løg × 3 stk. → ca. 8 DKK
-- Hvidløg (hoved) × 1 → ca. 8 DKK
-- Frisk ingefær (lille stykke) → ca. 5 DKK
-- Frisk basilikum/koriander (potte) → ca. 20 DKK
-- Agurk × 1 → ca. 12 DKK
-- Blandede svampe 250 g → ca. 25 DKK
+- Cherrytomater, Intensity 250 g — **28 DKK** *(tilbud)*
+- Kartofler 500 g — **15 DKK** *(tilbud)*
+- Gulerødder 500 g — ca. 8 DKK
+- Rødløg 2 stk. — ca. 5 DKK
+- Forårsløg 1 bundt — ca. 8 DKK
+- Hvidløg 1 hoved — ca. 5 DKK
+- Ingefær (lille stykke) — ca. 5 DKK
+- Rucola/bladesalat 1 pose — ca. 15 DKK
+- Citron 2 stk. — ca. 10 DKK
+- Frisk timian & rosmarin (evt. samlet bundt) — ca. 10 DKK
+- Frisk basilikum — ca. 15 DKK
 
 ### 🧀 Mejeri & æg
-- Bøffelmozzarella 125 g → **19,95 DKK** *(tilbud)*
-- Burrata 125 g → **22 DKK** *(tilbud — Salling Princip)*
-- Feta 150 g → **29,95 DKK** *(tilbud)*
-- Danske skrabeæg 10 stk. → **26 DKK** *(tilbud)*
-- AMA madlavningsfløde 330 ml → **10 DKK** *(tilbud)*
-- Kærgården økologisk smørbar 200 g → **19 DKK** *(tilbud)*
+- Bøffelmozzarella 125 g — **19.95 DKK** *(tilbud)*
+- Burrata di Andria 125 g — **27.95 DKK** *(tilbud)*
+- Feta 150 g (del af tilbudspakke, pris pr. kg 199.67) — **29.95 DKK** *(tilbud)*
+- Pastasauce med mascarpone 350 g — **26.75 DKK** *(tilbud)*
+- Danske L/XL brunch æg 4 stk. — **14 DKK** *(tilbud)*
+- Parmesan, revet 100 g — ca. 20 DKK
+- Smør 200 g (AMA) — **12 DKK** *(tilbud)*
 
-### 🧴 Pastasauce & konserves
-- Pastasauce med mascarpone 350 g → **26,75 DKK** *(tilbud)*
-- Økologiske hakkede tomater 400 g × 2 pk. → **12 DKK** *(2 × 6 DKK — tilbud)*
-- Mutti koncentreret tomatpuré 140 g → **10 DKK** *(tilbud)*
-
-### 🌾 Tørvarer (pasta, ris, krydderier)
-- Økologisk fuldkornspasta 500 g (penne) → **8 DKK** *(tilbud)*
-- Salling Jasminris 1 kg → **20 DKK** *(tilbud)*
-- Tikka masala krydderi → ca. 20 DKK
-- Soja sauce → ca. 15 DKK
-- Sesamolie (lille flaske) → ca. 25 DKK
-- Olivenolie (hvis ikke hjemme) → ca. 35 DKK
-- Lasagneplader 500 g → ca. 18 DKK
-- Revet parmesan 100 g → ca. 25 DKK
-- Sesamfrø → ca. 10 DKK
-
-### 🥶 Køl & frys
-- Fyldt pasta 250 g (spinat) → **18 DKK** *(tilbud)*
-- Hakket kyllingekød ca. 400–500 g → **39 DKK** *(tilbud — Rose/hakket kylling)*
+### 🍝 Tørvarer (pasta, ris, konserves)
+- Økologisk fuldkornspasta 500 g (fusilli/penne) — **8 DKK** *(tilbud)*
+- Pasta til mandag (fx spaghetti/penne) 500 g — ca. 12 DKK
+- Ita-San ramen nudler 2 × 200 g — **10 DKK pr. pakke → 20 DKK** *(tilbud)*
+- Økologiske hakkede tomater 400 g — **6 DKK** *(tilbud)*
+- Risotto-ris (arborio) 500 g — ca. 20 DKK
+- Jasminris (kan bruges til fremtidige retter) — *(ikke købt denne uge)*
+- Pesto 150 g — **69 DKK** *(tilbud — Note: lidt dyrt; alternativt vælg billigere variant)*
+- Grøntsagsbouillon (terninger eller bouillon) — ca. 10 DKK
+- Sojasauce 150 ml — ca. 12 DKK
+- Sesamolie lille flaske — ca. 20 DKK
+- Olivenolie (hvis ikke hjemme) — ca. 30 DKK
 
 ### 🍞 Brød & bageri
-- Pizzabunde × 2 (eller mel til hjemmelavet) → ca. 20 DKK
+- Pizzadej/fladbrød til kartoffelpizza — ca. 15 DKK
+
+### ❄️ Frys & køl
+- Økologiske kyllingeunderlår 400 g — **29 DKK** *(tilbud)*
+- Svampe (champignon eller blandede) 400 g — ca. 25 DKK
+
+### 🧴 Diverse
+- Hvidvin (lille flaske/minibox til risotto) — ca. 20 DKK
+- Chiliflager (hvis ikke hjemme) — ca. 10 DKK
 
 ---
 
@@ -218,24 +222,6 @@
 
 | Post | Estimeret pris (DKK) |
 |------|----------------------|
-| Grøntsager & frugt | 180 DKK |
-| Mejeri & æg | 127 DKK |
-| Pastasauce & konserves | 55 DKK |
-| Tørvarer (pasta, ris, krydderier) | 176 DKK |
-| Køl & frys | 57 DKK |
-| Brød & bageri | 20 DKK |
-| **Total** | **~ 615 DKK** |
-
-> ✅ **Inden for budget** — god margen til spontane indkøb eller ekstra råvarer til weekendlasagnen.
-
----
-
-## 🏷️ Ugens tilbud brugt
-
-| Produkt | Tilbudspris | Estimeret normalpris | Besparelse |
-|---------|-------------|----------------------|------------|
-| Bøffelmozzarella 125 g | 19,95 DKK | ~30 DKK | ~10 DKK |
-| Burrata 125 g | 22,00 DKK | ~35 DKK | ~13 DKK |
-| Feta 150 g | 29,95 DKK | ~40 DKK | ~10 DKK |
-| Danske skrabeæg 10 stk. | 26,00 DKK | ~35 DKK | ~9 DKK |
-| Past
+| Grøntsager & frugt | ca. 124 DKK |
+| Mejeri & æg | 129.65 DKK |
+| Tørvarer | ca. 207 DK
