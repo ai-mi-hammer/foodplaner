@@ -1,8 +1,8 @@
-# 🗓️ Ugens madplan — Uge 51 (14.–20. december 2026)
+# 🗓️ Ugens madplan — Uge 52 (21.–27. December 2026)
 
 > **Supermarked denne uge:** Føtex
 > **Budget:** 700–900 DKK/uge for to personer
-> Automatisk genereret: Monday 14. december 2026
+> Automatisk genereret: Monday 21. December 2026
 
 ---
 
@@ -10,14 +10,12 @@
 
 | Dag | Ret | Opskriftskilde |
 |-----|-----|----------------|
-| Mandag | Pasta med mozzarella og tomater (tilbud: øko pasta + bøffelmozzarella + hakkede tomater) | [Pasta med mozzarella og tomater](https://www.valdemarsro.dk/pasta-med-mozzarella-og-tomater/) |
-| Tirsdag | Kartoffelvafler med ovnbagt grønt og burrata (tilbud: burrata + aspargeskartofler) | [Kartoffelvafler med ovnbagt grønt og burrata](https://www.valdemarsro.dk/kartoffelvafler-med-ovnbagt-groent-og-burrata/) |
-| Onsdag | Pesto pasta med feta og salat (tilbud: øko pasta + pesto + feta) | [Pesto pasta](https://www.valdemarsro.dk/pesto-pasta/) |
-| Torsdag | Omelet med feta og tomat (tilbud: øko æg + feta + tomater) | [Omelet med gedefeta, tomat og sprød salat](https://www.valdemarsro.dk/omelet-med-gedefeta-tomat-og-sprod-salat/) |
-| Fredag | Kyllingepasta med mascarpone-tomatsauce (tilbud: kyllingebryst + mascarpone pastasauce + øko pasta) | [Pasta med svampe](https://www.valdemarsro.dk/pasta-med-svampe/) |
-| Weekend (valgfri) | Svampelasagne med pitabrød og salat (tilbud: øko pasta + pitabrød) | [Svampelasagne](https://www.valdemarsro.dk/svampelasagne/) |
-
-> 🍗 **Køddagret denne uge:** Fredag (kylling) — 1 ud af 5 hverdage.
+| Mandag | Kartoffelpizza med mascarpone og burrata | [valdemarsro.dk](https://www.valdemarsro.dk/sondagspizza/) |
+| Tirsdag | Pasta med feta, tomater og frisk salat | [Pasta med mozzarella og tomater](https://www.valdemarsro.dk/pasta-med-mozzarella-og-tomater/) |
+| Onsdag | Vegetar ramen med svampe og æg | [Vegetar ramen med svampe og æg](https://www.valdemarsro.dk/vegetar-ramen-med-svampe-og-aeg/) |
+| Torsdag | Omelet med gedefeta, tomat og sprød salat | [Omelet med gedefeta, tomat og sprød salat](https://www.valdemarsro.dk/omelet-med-gedefeta-tomat-og-sprod-salat/) |
+| Fredag | Kylling med parmesan (køddag) | [Kylling med parmesan](https://www.valdemarsro.dk/kylling-med-parmesan/) |
+| Weekend (valgfri) | Kartoffelvafler med ovnbagt grønt og burrata — festlig julemad til to | [Kartoffelvafler med ovnbagt grønt og burrata](https://www.valdemarsro.dk/kartoffelvafler-med-ovnbagt-groent-og-burrata/) |
 
 ---
 
@@ -25,194 +23,212 @@
 
 ---
 
-### 🍝 Mandag — Pasta med mozzarella og tomater
+### 🍕 Mandag — Kartoffelpizza med mascarpone og burrata
 
 **Ingredienser (2 personer)**
-- 250 g økologisk fuldkornspasta (fusilli eller penne)
-- 125 g bøffelmozzarella
-- 400 g økologiske hakkede tomater (dåse)
+- 2 pizzabunde (købes færdige eller lav selv af pizzadej)
+- 150 g mascarpone pastasauce (tilbud)
+- 1 pk burrata (125 g, tilbud)
+- 400 g aspargeskartofler, kogte og skivede
+- 1 rødløg, tyndt snittet
+- Frisk timian
+- Olivenolie, salt og peber
+- Lidt Parmigiano Reggiano til drys
+
+**Fremgangsmåde**
+1. Forvarm ovnen til 230°C (varmluft).
+2. Rul pizzabundene ud og smør mascarpone-sauce jævnt over.
+3. Kog aspargeskartofler i let saltet vand, 10–12 min, afkøl let og skær i skiver.
+4. Fordel kartoffelskiver og rødløgsringe over pizzaerne.
+5. Dryp med olivenolie og drys med frisk timian, salt og peber.
+6. Bag 10–12 min til bunden er sprød og gylden.
+7. Tag ud af ovnen, placér burrata midt på og riv lidt Parmigiano over.
+8. Servér straks med en simpel grøn salat.
+
+🔗 [valdemarsro.dk](https://www.valdemarsro.dk/sondagspizza/)
+
+---
+
+### 🍝 Tirsdag — Pasta med feta, tomater og frisk salat
+
+**Ingredienser (2 personer)**
+- 250 g pasta (fx penne eller fusilli)
+- 150 g feta (tilbud)
+- 200 g Red Pearl tomater eller Intensity tomater (tilbud)
 - 2 fed hvidløg
 - Frisk basilikum
-- Olivenolie, salt, peber, chiliflager
+- Olivenolie
+- Salt, peber og chiliflager
+- Grøn salat til siden (fx rucola eller mixed leaves)
 
 **Fremgangsmåde**
-1. Kog pasta efter anvisning i godt saltet vand.
-2. Varm olivenolie i en pande og svits finthakket hvidløg ved middel varme i 1–2 min.
-3. Tilsæt hakkede tomater, chiliflager, salt og peber. Lad saucen simre 10–12 min.
-4. Smag saucen til og rør lidt kogevand i hvis den er for tyk.
-5. Vend den kogte pasta i tomatsaucen.
-6. Anret i skåle og læg bøffelmozzarella i stykker ovenpå.
-7. Afslut med frisk basilikum og et skvæt olivenolie.
+1. Kog pasta i rigeligt saltet vand efter pakkens anvisning.
+2. Halver tomaterne og steg dem i olivenolie med hvidløg på middelhøj varme, 4–5 min.
+3. Knus fetaen groft og rør den i tomatsaucen — den smelter let og cremet.
+4. Tilsæt kogt, afdrænnet pasta og rør godt rundt.
+5. Smag til med salt, peber og chiliflager.
+6. Anret med friske basilikumblade over.
+7. Servér med en simpel grøn salat vendt i olivenolie og citronsaft.
 
-🔗 [valdemarsro.dk/pasta-med-mozzarella-og-tomater](https://www.valdemarsro.dk/pasta-med-mozzarella-og-tomater/)
+🔗 [Pasta med mozzarella og tomater](https://www.valdemarsro.dk/pasta-med-mozzarella-og-tomater/)
 
 ---
 
-### 🧇 Tirsdag — Kartoffelvafler med ovnbagt grønt og burrata
+### 🍜 Onsdag — Vegetar ramen med svampe og æg
 
 **Ingredienser (2 personer)**
-- 400 g aspargeskartofler (kogt og moset)
-- 1 æg
-- 3 spsk mel
-- 125 g burrata
-- 1 peberfrugt
-- 1 zucchini (ca. 200 g)
-- Olivenolie, timian, salt, peber
-- Evt. frisk basilikum
+- 2 pk Samyang instant nudler eller Nongshim (tilbud)
+- 200 g blandede svampe (fx champignon og shiitake)
+- 2 æg
+- 1 l grøntsagsbouillon
+- 2 spsk sojasauce
+- 1 tsk sesamolie
+- 2 forårsløg
+- 1 fed hvidløg + frisk ingefær
+- Baby spinat eller pak choi
+- Chili efter smag
 
 **Fremgangsmåde**
-1. Forvarm ovnen til 220°C. Skær peberfrugt og zucchini i tern, vend med olivenolie, salt og timian. Bag 20 min.
-2. Kog kartoflerne møre, lad dampe af og mos dem groft.
-3. Bland kartoffelmos med æg, mel, salt og peber til en ensartet dej.
-4. Bag vaflerne i et vaffeljern i 4–5 min til gyldne og sprøde.
-5. Anret vafler på tallerkener, læg ovnbagt grønt ovenpå.
-6. Placer burrata i midten og bræk den let op.
-7. Drys med frisk basilikum og et skvæt olivenolie. Server straks.
+1. Kog æggene bløde (6–7 min), afkøl i koldt vand og skræl.
+2. Svits svampe i lidt olie med hvidløg og ingefær, 5 min.
+3. Bring bouillon i kog, tilsæt sojasauce og sesamolie.
+4. Kog nudlerne efter anvisning (sæt krydderiposen til side eller brug delvist).
+5. Tilsæt spinat/pak choi til bouillonen de sidste 1–2 min.
+6. Fordel nudler i skåle, hæld bouillon over.
+7. Top med svampe, halverede æg, forårsløg og chili.
 
-🔗 [valdemarsro.dk/kartoffelvafler-med-ovnbagt-groent-og-burrata](https://www.valdemarsro.dk/kartoffelvafler-med-ovnbagt-groent-og-burrata/)
+🔗 [Vegetar ramen med svampe og æg](https://www.valdemarsro.dk/vegetar-ramen-med-svampe-og-aeg/)
 
 ---
 
-### 🌿 Onsdag — Pesto pasta med feta og salat
+### 🍳 Torsdag — Omelet med feta, tomat og sprød salat
 
 **Ingredienser (2 personer)**
-- 250 g økologisk spaghetti
-- 150 g pesto (tilbud)
-- 100 g feta, smuldret
-- 200 g cherrytomater (Red Pearl)
-- Håndfuld rucola eller grøn salat
-- Olivenolie, sort peber
-- Evt. ristet pinjekerner
-
-**Fremgangsmåde**
-1. Kog spaghetti i godt saltet vand til al dente. Gem 1 dl kogevand.
-2. Halver cherrytomaterne.
-3. Vend varm pasta med pesto og lidt kogevand til cremet konsistens.
-4. Anret pasta i dybe tallerkener.
-5. Fordel smuldret feta og cherrytomater ovenpå.
-6. Læg rucola ved siden af og dryp med olivenolie.
-7. Kværn sort peber over og server med det samme.
-
-🔗 [valdemarsro.dk/pesto-pasta](https://www.valdemarsro.dk/pesto-pasta/)
-
----
-
-### 🍳 Torsdag — Omelet med feta og tomat
-
-**Ingredienser (2 personer)**
-- 4 økologiske æg
-- 100 g feta, smuldret
-- 200 g Ida-tomater eller Red Pearl, skåret i halve
-- 1 lille rødløg, finthakket
-- Frisk timian eller oregano
+- 4–5 æg
+- 100 g feta (rest fra uge eller ny pakke — tilbud)
+- 100 g Intensity- eller Red Pearl-tomater (tilbud)
+- Frisk oregano eller timian
 - Smør til stegning
-- Salt, peber
-- Pitabrød til servering (valgfrit)
+- Grøn salat: rucola, agurk, olivenolie, citron
+- Salt og peber
+- Pitabrød til siden (tilbud)
 
 **Fremgangsmåde**
-1. Pisk æggene godt med salt og peber.
-2. Smelt smør på en pande ved middel varme til det skummer.
-3. Hæld æggemassen på panden og lad den stivne langsomt i kanterne.
-4. Fordel feta, løg og halverede tomater over den ene halvdel af omeletten.
-5. Fold omeletten og lad den stå 1 min til feta begynder at smelte.
-6. Drys frisk timian over og server straks.
-7. Server med pitabrød og en enkel grøn salat.
+1. Pisk æggene let med salt og peber.
+2. Smelt smør på en middelstor pande ved middel varme.
+3. Hæld æggemassen på og lad den sætte sig i kanten.
+4. Fordel smulder feta og halved tomater over halvdelen af omeletten.
+5. Drys med friske krydderurter.
+6. Fold omeletten og lad den blive fast, 1–2 min mere.
+7. Servér med sprød grøn salat vendt i olivenolie og citron samt et pitabrød.
 
-🔗 [valdemarsro.dk/omelet-med-gedefeta-tomat-og-sprod-salat](https://www.valdemarsro.dk/omelet-med-gedefeta-tomat-og-sprod-salat/)
+🔗 [Omelet med gedefeta, tomat og sprød salat](https://www.valdemarsro.dk/omelet-med-gedefeta-tomat-og-sprod-salat/)
 
 ---
 
-### 🍗 Fredag — Kyllingepasta med mascarpone-tomatsauce *(ugens køddagret)*
+### 🍗 Fredag — Kylling med parmesan (køddag)
 
 **Ingredienser (2 personer)**
-- 300 g kyllingebrystfilet, skåret i tern
-- 250 g økologisk fuldkornspasta
-- 350 g mascarpone pastasauce (tilbud — mascarpone eller basilikum)
-- 1 fed hvidløg
+- 2 kyllingebryster (ca. 400 g i alt — fra hel kylling eller købes separat)
+- 60 g Parmigiano Reggiano, revet (tilbud)
+- 1 æg, pisket
+- 3–4 spsk rasp
+- 200 g Intensity-tomater (tilbud)
 - Frisk basilikum
-- Olivenolie, salt, peber, chiliflager
+- Olivenolie
+- Salt og peber
+- Pasta eller aspargeskartofler til tilbehør
 
 **Fremgangsmåde**
-1. Kog pasta i godt saltet vand til al dente.
-2. Varm olivenolie på en pande og svits hvidløg 1 min.
-3. Tilsæt kyllingetern, krydr med salt, peber og chiliflager. Steg 6–8 min til gyldne og gennemstegte.
-4. Hæld mascarpone pastasaucen over kyllingen og varm igennem 3–4 min.
-5. Vend den kogte pasta i saucen og rør godt.
-6. Smag til og tilsæt evt. lidt pastavand for cremere konsistens.
-7. Server i skåle med frisk basilikum og friskkværnet peber.
+1. Bank kyllingebrysterne let flade med en kødhammer eller rullestok.
+2. Vend kylling i pisket æg, derefter i blanding af rasp og revet parmesan.
+3. Steg i olivenolie ved middel-høj varme, 4–5 min på hver side til gyldne.
+4. Halvér tomaterne og steg dem kort ved siden af eller i separat pande.
+5. Finish kyllingen i ovnen ved 180°C i 8–10 min hvis nødvendigt.
+6. Kog pasta eller steg aspargeskartofler som tilbehør.
+7. Anret med tomater og frisk basilikum over kyllingen.
 
-> 📌 Opskriftskilden er justeret til nærmeste match på valdemarsro.dk
-🔗 [valdemarsro.dk/pasta-med-svampe](https://www.valdemarsro.dk/pasta-med-svampe/)
+🔗 [Kylling med parmesan](https://www.valdemarsro.dk/kylling-med-parmesan/)
 
 ---
 
-### 🫙 Weekend (valgfri) — Svampelasagne med pitabrød og salat
+### 🧇 Weekend (valgfri) — Kartoffelvafler med ovnbagt grønt og burrata
+
+Perfekt til en hyggelig juleweekend for to — festlig, nem og imponerende.
 
 **Ingredienser (2 personer)**
-- 200 g lasagneplader (tørvare)
-- 300 g blandede svampe
-- 1 dåse hakkede tomater (400 g)
-- 1 løg, 2 fed hvidløg
-- 200 ml fløde (ca.)
+- 400 g aspargeskartofler (tilbud)
+- 2 æg
+- 3 spsk mel
 - 50 g revet ost
-- Olivenolie, timian, salt, peber
-- 420 g pitabrød (tilbud — til siden)
+- 1 pk burrata (125 g, tilbud)
+- 1 squash eller peberfrugt, skåret i tern
+- Frisk timian og rosmarin
+- Olivenolie, salt, peber
+- Lidt Parmigiano til drys
 
 **Fremgangsmåde**
-1. Forvarm ovnen til 200°C.
-2. Svits løg og hvidløg i olivenolie 3 min. Tilsæt svampe og steg til møre.
-3. Hæld hakkede tomater i, krydr med timian, salt og peber. Simrer 10 min.
-4. Lav en simpel bechamelsauce af smør, mel og fløde.
-5. Byg lasagnen lagvis: tomatsauce → lasagneplader → bechamel. Gentag 2–3 gange.
-6. Afslut med bechamel og revet ost. Bag 30–35 min til gylden.
-7. Lad hvile 5 min. Server med opvarmede pitabrød og en frisk salat.
+1. Kog kartofler, mos dem groft og afkøl let.
+2. Bland kartoffelmos med æg, mel, ost, salt og peber.
+3. Forvarm vaffeljern og bag kartoffelvafler gyldne, ca. 5 min pr. portion.
+4. Skær grøntsager i tern, vend med olie og krydderurter og bag i ovn 20 min ved 200°C.
+5. Anret vafler med ovnbagt grønt ovenpå.
+6. Placér burrata i midten, dryp olivenolie over og drys Parmigiano.
+7. Servér straks med et glas koldt hvidvin — god jul! 🎄
 
-🔗 [valdemarsro.dk/svampelasagne](https://www.valdemarsro.dk/svampelasagne/)
+🔗 [Kartoffelvafler med ovnbagt grønt og burrata](https://www.valdemarsro.dk/kartoffelvafler-med-ovnbagt-groent-og-burrata/)
 
 ---
 
 ## 🛒 Indkøbsliste — Føtex
 
 ### 🥦 Grøntsager & frugt
-- Zucchini, 1 stk. — ca. 10 DKK
-- Peberfrugt, 1 stk. — ca. 8 DKK
-- Rødløg, 1 stk. — ca. 4 DKK
-- Hvidløg, 1 hoved — ca. 6 DKK
-- Rucola/grøn salat, 1 pose — ca. 15 DKK
-- Frisk basilikum, 1 potte — ca. 15 DKK
-- Frisk timian, 1 bdt. — ca. 10 DKK
-- Blandede svampe, 300 g — ca. 25 DKK
-- **Red Pearl tomater 200 g →** 28 DKK *(tilbud)*
-- **Spisemodne avocadoer 3 stk. →** 22 DKK *(tilbud — til snack/frokost)*
+- Aspargeskartofler 750 g × 2 → **15 DKK** (tilbud pr. pose)
+- Red Pearl tomater 200 g → **28 DKK** (tilbud)
+- Intensity tomater 250 g → **28 DKK** (tilbud)
+- Svampe (champignon + shiitake), ca. 300 g — ca. 25 DKK
+- Baby spinat / pak choi, 150 g — ca. 18 DKK
+- Rødløg × 2 — ca. 5 DKK
+- Forårsløg × 1 bundt — ca. 10 DKK
+- Hvidløg × 1 hoved — ca. 8 DKK
+- Frisk ingefær, lille stykke — ca. 5 DKK
+- Citron × 1 — ca. 5 DKK
+- Agurk × 1 — ca. 10 DKK
+- Rucola/mixed leaves, 75 g — ca. 15 DKK
+- Squash eller peberfrugt × 1 — ca. 12 DKK
 
 ### 🧀 Mejeri & æg
-- **Dava økologiske æg, 8 stk. →** 18 DKK *(tilbud)*
-- **Feta, 150–200 g →** 29,95 DKK *(tilbud)*
-- **Bøffelmozzarella, 125 g →** 19,95 DKK *(tilbud)*
-- **Burrata, 125 g →** 27,95 DKK *(tilbud)*
-- Revet ost til lasagne, 100 g — ca. 15 DKK
-- Fløde, 200 ml — ca. 12 DKK
-- **Kærgården økologisk smørbar 200 g →** 12 DKK *(tilbud)*
+- Feta 150 g → **29.95 DKK** (tilbud)
+- Burrata 125 g × 2 → **27.95 DKK** pr. stk. (tilbud)
+- Parmigiano Reggiano 200 g → **64.95 DKK** (tilbud)
+- Mascarpone pastasauce 350 g → **26.75 DKK** (tilbud)
+- Arla sødmælk 1 L → **4.95 DKK** (tilbud)
+- Æg 10 stk — ca. 25 DKK
+- Lurpak smør 200 g → **9.95 DKK** (tilbud)
+- Revet ost til vafler, 100 g — ca. 12 DKK
 
 ### 🫙 Tørvarer (pasta, ris, konserves)
-- **Økologisk fuldkornspasta 500 g (fusilli/penne) →** 8 DKK *(tilbud)*
-- **Økologisk spaghetti 500 g →** 8 DKK *(tilbud)*
-- **Økologiske hakkede tomater, 2 × 400 g →** 2 × 6 = 12 DKK *(tilbud)*
-- Lasagneplader, 250 g — ca. 18 DKK
-- **Pesto 150 g →** 69 DKK *(tilbud)*
-- Mel, 200 g (til vafler/bechamel) — ca. 5 DKK
-- Olivenolie (antager at I har dette — ellers ca. 40 DKK)
+- Pasta 500 g (penne eller fusilli) × 2 — ca. 15 DKK pr. pk
+- Samyang / Nongshim instant nudler × 2 → **18 DKK** pr. stk. (tilbud)
+- Grøntsagsbouillon, 1 L (terning eller karton) — ca. 12 DKK
+- Sojasauce, lille flaske — ca. 15 DKK
+- Sesamolie, lille flaske — ca. 25 DKK
+- Rasp, 200 g — ca. 10 DKK
+- Mel, 500 g — ca. 10 DKK
+- Olivenolie, 500 ml — ca. 35 DKK
+- Chiliflager — ca. 8 DKK
 
 ### 🍞 Brød & bageri
-- **Pitabrød 420 g (hvedesurdej) →** 23,95 DKK *(tilbud)*
+- Pitabrød (hvedesurdej) 420 g → **23.95 DKK** (tilbud)
+- Pizzabunde × 2 (færdige) — ca. 20 DKK
 
-### ❄️ Frys & køl
-- **Mascarpone pastasauce 350 g →** 26,75 DKK *(tilbud)*
-- **Rose dansk kyllingebrystfilet, 300 g (køb 900 g, frys resten) →** 69 DKK *(tilbud)*
-- **Danske aspargeskartofler 750 g →** 20 DKK *(tilbud)*
+### 🧊 Frys & køl
+- Kyllingebryster 2 stk. / ca. 400 g — ca. 50 DKK
 
-### 🧂 Diverse
-- Chiliflager, sort peber, timian (tørret), salt — ca. 15 DKK *(antages delvist på lager)*
+### 🌿 Diverse
+- Frisk basilikum × 1 potte — ca. 15 DKK
+- Frisk timian × 1 potte — ca. 15 DKK
+- Frisk oregano × 1 potte (eller tørret) — ca. 10 DKK
 
 ---
 
@@ -220,12 +236,12 @@
 
 | Post | Estimeret pris (DKK) |
 |------|----------------------|
-| Grøntsager & frugt | ~ 143 DKK |
-| Mejeri & æg | ~ 135 DKK |
-| Tørvarer (pasta, konserves, pesto) | ~ 126 DKK |
-| Brød & bageri | ~ 24 DKK |
-| Frys & køl (kylling + kartofler + sauce) | ~ 116 DKK |
-| Diverse (krydderier) | ~ 15 DKK |
-| **Total** | **~ 559 DKK** |
+| Grøntsager & frugt | ca. 169 DKK |
+| Mejeri & æg | ca. 211 DKK |
+| Tørvarer | ca. 171 DKK |
+| Brød & bageri | ca. 44 DKK |
+| Frys & køl | ca. 50 DKK |
+| Diverse (krydderurter mm.) | ca. 40 DKK |
+| **Total** | **ca. 685 DKK** ✅ |
 
-> ✅ **Godt under budgettet på 700–900 DKK!** Der er god plads til weekendmiddagen (lasagne), som tilføjer ca. 80–100 DKK ekstra
+> ✅ Budgettet holdes — inden for 700–900
